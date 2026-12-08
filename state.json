@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T06:46:37+00:00",
+ "checked_at": "2026-12-08T14:25:38+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -22,6 +22,14 @@
      "nine_one": true,
      "status": "sold-out",
      "tags": [
+      "9+1"
+     ]
+    },
+    "Medical Volunteers (Must be licensed in NYS)": {
+     "nine_one": true,
+     "status": "available",
+     "tags": [
+      "medical",
       "9+1"
      ]
     },
