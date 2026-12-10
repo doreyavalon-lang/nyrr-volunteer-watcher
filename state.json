@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T16:02:05+00:00",
+ "checked_at": "2026-12-10T01:20:26+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -574,7 +574,7 @@
    "roles": {
     "Ambassador": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -582,7 +582,7 @@
     },
     "T-Shirt Distribution": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -595,7 +595,7 @@
    "roles": {
     "Additional Professions": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -604,7 +604,7 @@
     },
     "EMT &amp; EMT-P (Paramedic)": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -613,7 +613,7 @@
     },
     "Licensed Massage Therapist, Physical Therapist, Occupational Therapist": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -622,7 +622,7 @@
     },
     "Nursing Professional - Registered Nurse, Nurse Practitioner &amp; Licensed Practical Nurse": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -631,7 +631,7 @@
     },
     "Pharmacists": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -640,7 +640,7 @@
     },
     "Physician Assistants": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -649,7 +649,7 @@
     },
     "Physicians - Attending/Fellow": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -658,7 +658,7 @@
     },
     "Resident Physicians": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -667,7 +667,7 @@
     },
     "Student - Medical Volunteer": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "available",
      "tags": [
       "medical",
       "No +1",
@@ -681,7 +681,7 @@
    "roles": {
     "Course - Course Marshal - Central Park": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -689,7 +689,7 @@
     },
     "Course - Course Marshal - Prospect Park": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -697,7 +697,7 @@
     },
     "Course - Fluid Station 1": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -705,7 +705,7 @@
     },
     "Course - Fluid Station 2": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -713,7 +713,7 @@
     },
     "Course - Fluid Station 3": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -721,7 +721,7 @@
     },
     "Course - Fluid Station 6": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -729,7 +729,7 @@
     },
     "Course - Fluid Station 7": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -737,7 +737,7 @@
     },
     "Course - Fluid Station 8": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -745,7 +745,7 @@
     },
     "Post-Finish - Ambassador": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -753,7 +753,7 @@
     },
     "Post-Finish - Bag Claim": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -761,7 +761,7 @@
     },
     "Post-Finish - Green Team": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -769,7 +769,7 @@
     },
     "Post-Finish - Heat Sheet Distribution": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -777,7 +777,7 @@
     },
     "Post-Finish - Jump Team": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -785,7 +785,7 @@
     },
     "Post-Finish - Medals Distribution": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -793,7 +793,7 @@
     },
     "Post-Finish - Recovery Bag Distribution": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -801,7 +801,7 @@
     },
     "Post-Finish - VIP Hospitality": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -809,7 +809,7 @@
     },
     "Post-Finish - Volunteer Support": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -817,7 +817,7 @@
     },
     "Post-Finish - Walk-Off Marshal": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -825,7 +825,7 @@
     },
     "Start - Ambassador East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -833,7 +833,7 @@
     },
     "Start - Ambassador West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -841,7 +841,7 @@
     },
     "Start - Bag Check East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -849,7 +849,7 @@
     },
     "Start - Bag Check West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -857,7 +857,7 @@
     },
     "Start - Clothing Collection East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -865,7 +865,7 @@
     },
     "Start - Clothing Collection West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -873,7 +873,7 @@
     },
     "Start - Corral Marshals East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -881,7 +881,7 @@
     },
     "Start - Corral Marshals West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -889,7 +889,7 @@
     },
     "Start - Green Team East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -897,7 +897,7 @@
     },
     "Start - Green Team West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -905,7 +905,7 @@
     },
     "Start - Volunteer Support East": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
@@ -913,7 +913,7 @@
     },
     "Start - Volunteer Support West": {
      "nine_one": false,
-     "status": "coming-soon",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
